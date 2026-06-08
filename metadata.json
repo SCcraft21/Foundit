@@ -1,0 +1,6 @@
+{
+  "name": "FoundIt",
+  "description": "Professional Lost & Found Management Platform with AI-powered matching, secure verification, and real-time dashboard analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
